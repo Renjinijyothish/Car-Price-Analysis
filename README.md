@@ -15,3 +15,5 @@ This repository contains an exploratory data analysis (EDA) and price prediction
 
 ### Files in this Repository
 car prices Data_compressed.xlsx
+Power BI-Car Price Dash Board.pbix
+car prices Data Excel visualization.xlsx
